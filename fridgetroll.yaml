@@ -108,6 +108,7 @@ web_server:
   port: 80
   version: 3
   local: true
+  ota: false
   sorting_groups:
     - id: "environment"
       name: "Environment"
